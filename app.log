@@ -1,0 +1,10 @@
+2024-01-15 09:00:01 INFO User login successful - user_id=101
+2024-01-15 09:00:45 ERROR Database connection failed - db=payments
+2024-01-15 09:01:10 INFO Payment processed - amount=500
+2024-01-15 09:01:55 WARNING Response time high - endpoint=/api/orders
+2024-01-15 09:02:30 ERROR Database connection failed - db=payments
+2024-01-15 09:03:00 INFO User logout - user_id=101
+2024-01-15 09:03:45 ERROR Null pointer exception - module=invoicing
+2024-01-15 09:04:10 WARNING Response time high - endpoint=/api/orders
+2024-01-15 09:04:55 ERROR Database connection failed - db=payments
+2024-01-15 09:05:30 INFO New ticket created - ticket_id=5501
